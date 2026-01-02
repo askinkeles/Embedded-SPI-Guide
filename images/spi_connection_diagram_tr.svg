@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 350">
+  <rect width="800" height="350" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arrowMaster" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#1565C0" />
+    </marker>
+    <marker id="arrowSlave" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#7B1FA2" />
+    </marker>
+    <marker id="arrowControl" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#C62828" />
+    </marker>
+  </defs>
+
+  <rect x="50" y="50" width="200" height="250" rx="10" fill="#E3F2FD" stroke="#1565C0" stroke-width="3"/>
+  <text x="150" y="90" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold" fill="#1565C0">MASTER</text>
+  <text x="150" y="115" text-anchor="middle" font-family="Arial" font-size="14" fill="#1565C0">(ESP32 / Controller)</text>
+
+  <rect x="550" y="50" width="200" height="250" rx="10" fill="#FFF3E0" stroke="#E65100" stroke-width="3"/>
+  <text x="650" y="90" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold" fill="#E65100">SLAVE</text>
+  <text x="650" y="115" text-anchor="middle" font-family="Arial" font-size="14" fill="#E65100">(Sensör / Peripheral)</text>
+
+  <line x1="250" y1="150" x2="540" y2="150" stroke="#1565C0" stroke-width="4" marker-end="url(#arrowMaster)"/>
+  <text x="400" y="140" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#1565C0">SCK (Saat Sinyali)</text>
+  <circle cx="250" cy="150" r="5" fill="#1565C0"/>
+  <circle cx="550" cy="150" r="5" fill="#E65100"/>
+
+  <line x1="250" y1="190" x2="540" y2="190" stroke="#2E7D32" stroke-width="4" marker-end="url(#arrowMaster)"/> <text x="400" y="180" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#2E7D32">MOSI (Veri Gider)</text>
+  <circle cx="250" cy="190" r="5" fill="#2E7D32"/>
+  <circle cx="550" cy="190" r="5" fill="#E65100"/>
+
+  <line x1="550" y1="230" x2="260" y2="230" stroke="#7B1FA2" stroke-width="4" marker-end="url(#arrowSlave)"/> <text x="400" y="220" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#7B1FA2">MISO (Veri Gelir)</text>
+  <circle cx="250" cy="230" r="5" fill="#1565C0"/>
+  <circle cx="550" cy="230" r="5" fill="#7B1FA2"/>
+
+  <line x1="250" y1="270" x2="540" y2="270" stroke="#C62828" stroke-width="4" stroke-dasharray="10,5" marker-end="url(#arrowControl)"/>
+  <text x="400" y="260" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#C62828">CS (Seçim Hattı)</text>
+  <circle cx="250" cy="270" r="5" fill="#C62828"/>
+  <circle cx="550" cy="270" r="5" fill="#E65100"/>
+
+</svg>
